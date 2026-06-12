@@ -1,0 +1,150 @@
+/* Seleciona TODOS os elementos da página */
+* {
+    margin: 0;          /* Remove margens padrão */
+    padding: 0;         /* Remove espaçamentos internos padrão */
+    box-sizing: border-box; /* Faz largura e altura incluírem bordas e padding */
+}
+
+body {
+    background-color: #000000; /* Define fundo preto */
+
+    color: #ffffff; /* Define cor do texto como branca */
+
+    font-family: Arial, Helvetica, sans-serif;
+    /* Define a fonte do site */
+
+    display: flex;
+    /* Ativa o Flexbox para facilitar alinhamentos */
+
+    flex-direction: column;
+    /* Organiza os elementos em coluna (um abaixo do outro) */
+
+    justify-content: center;
+    /* Centraliza verticalmente */
+
+    align-items: center;
+    /* Centraliza horizontalmente */
+
+    min-height: 100vh;
+    /* Faz o body ocupar 100% da altura da tela */
+
+    text-align: center;
+    /* Centraliza os textos */
+}
+
+.dado {
+    width: 180px;
+    /* Define a largura da imagem */
+
+    margin-bottom: 20px;
+    /* Cria um espaço abaixo da imagem */
+}
+
+h1 {
+    font-size: 42px;
+    /* Tamanho da fonte */
+
+    margin-bottom: 10px;
+    /* Espaço abaixo do título */
+}
+
+h2 {
+    font-size: 24px;
+    /* Tamanho da fonte */
+
+    margin-bottom: 30px;
+    /* Espaço abaixo do subtítulo */
+
+    color: #bdbdbd;
+    /* Cor cinza clara */
+}
+
+div {
+    display: flex;
+    /* Coloca os inputs lado a lado */
+
+    gap: 15px;
+    /* Espaço entre os inputs */
+
+    margin-bottom: 25px;
+    /* Espaço abaixo da div */
+}
+
+input {
+    width: 140px;
+    /* Largura */
+
+    height: 45px;
+    /* Altura */
+
+    border: 2px solid #ffffff;
+    /* Borda branca com espessura de 2px */
+
+    border-radius: 10px;
+    /* Arredonda os cantos */
+
+    background-color: #1a1a1a;
+    /* Fundo cinza escuro */
+
+    color: white;
+    /* Texto branco */
+
+    font-size: 18px;
+    /* Tamanho da fonte */
+
+    text-align: center;
+    /* Centraliza o texto digitado */
+
+    outline: none;
+    /* Remove a borda azul ao clicar */
+}
+
+input::placeholder {
+    color: #888;
+    /* Cor do texto de dica (placeholder) */
+}
+
+button {
+    width: 200px;
+    /* Largura do botão */
+
+    height: 50px;
+    /* Altura do botão */
+
+    border: none;
+    /* Remove borda */
+
+    border-radius: 10px;
+    /* Arredonda os cantos */
+
+    background-color: #00c853;
+    /* Cor verde */
+
+    color: white;
+    /* Texto branco */
+
+    font-size: 18px;
+    /* Tamanho da letra */
+
+    font-weight: bold;
+    /* Texto em negrito */
+
+    cursor: pointer;
+    /* Muda o cursor para mãozinha */
+
+    transition: 0.3s;
+    /* Faz animações suaves */
+}
+
+button:hover {
+    background-color: #00e676;
+    /* Muda para verde mais claro ao passar o mouse */
+
+    transform: scale(1.05);
+    /* Aumenta 5% o tamanho */
+}
+
+button:active {
+    transform: scale(0.98);
+    /* Diminui um pouco quando é clicado */
+}
